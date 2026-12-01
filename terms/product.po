@@ -749,6 +749,12 @@ msgid "Soft-close pedal bin for office use"
 msgstr ""
 
 #. module: product
+#. odoo-python
+#: code:addons/product/report/product_pricelist_report.py:0
+msgid "Sorry, you are not allowed to access this document."
+msgstr ""
+
+#. module: product
 #: model_terms:ir.ui.view,arch_db:product.product_normal_form_view model_terms:ir.ui.view,arch_db:product.product_template_only_form_view
 msgid "Specify unit"
 msgstr ""

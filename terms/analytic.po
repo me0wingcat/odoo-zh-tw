@@ -59,3 +59,9 @@ msgstr ""
 #: code:addons/analytic/models/ir_config_parameter.py:0
 msgid "The value for %s must be the ID to a valid analytic plan that is not a subplan"
 msgstr ""
+
+#. module: analytic
+#. odoo-python
+#: code:addons/analytic/models/analytic_mixin.py:0
+msgid "Wrong analytic distribution format"
+msgstr ""

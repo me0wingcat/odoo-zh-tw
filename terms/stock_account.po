@@ -275,6 +275,12 @@ msgstr ""
 msgid "Origin Company"
 msgstr ""
 
+#. module: stock_account
+#. odoo-python
+#: code:addons/stock_account/models/stock_move.py:0
+msgid "Others"
+msgstr ""
+
 # company wording
 #. module: stock_account
 #. odoo-python
@@ -367,6 +373,12 @@ msgid "Valuation by Lot/Serial"
 msgstr ""
 
 #. module: stock_account
+#. odoo-python
+#: code:addons/stock_account/models/stock_move.py:0
+msgid "Valuation correction following a cost change on: %s"
+msgstr ""
+
+#. module: stock_account
 #: model:ir.model.fields,field_description:stock_account.field_stock_move__value_justification
 msgid "Value Description"
 msgstr ""
@@ -405,12 +417,6 @@ msgstr ""
 msgid ""
 "You cannot enable lot valuation because the following products have on-hand quantities without a lot/serial number:\n"
 "%s"
-msgstr ""
-
-#. module: stock_account
-#. odoo-python
-#: code:addons/stock_account/models/stock_picking.py:0
-msgid "You cannot modify the scheduled date of operation %s because it falls within a locked fiscal period."
 msgstr ""
 
 #. module: stock_account
